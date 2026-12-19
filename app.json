@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "ZUNO",
@@ -7,12 +8,24 @@
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
-    "plugins": ["expo-router", "expo-image-picker"],
-    "experiments": { "typedRoutes": true },
-    "web": {"bundler": "metro",
-  "output": "static"
-},
-    "ios": { "supportsTablet": true, "bundleIdentifier": "com.yourcompany.zuno" },
-    "android": { "package": "com.yourcompany.zuno" }
+    "plugins": [
+      "expo-router",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.zuno"
+    },
+    "android": {
+      "package": "com.yourcompany.zuno"
+    }
   }
 }
+
