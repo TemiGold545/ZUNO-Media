@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "ZUNO",
+    "slug": "zuno",
+    "scheme": "zuno",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router", "expo-image-picker"],
+    "experiments": { "typedRoutes": true },
+    "web": { "bundler": "metro" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.yourcompany.zuno" },
+    "android": { "package": "com.yourcompany.zuno" }
+  }
+}
